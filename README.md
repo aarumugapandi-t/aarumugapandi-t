@@ -34,15 +34,15 @@
 ### 📊 GitHub Stats & Activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=aarumugapandi400267&show_icons=true&theme=tokyonight&hide_title=true" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=aarumugapandi-t&show_icons=true&theme=tokyonight&hide_title=true" alt="GitHub Stats" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=aarumugapandi400267&theme=tokyonight" alt="GitHub Streak" />
+  <img src="https://github-readme-streak-stats.herokuapp.com?user=aarumugapandi-t&theme=tokyonight" alt="GitHub Streak" />
 </p>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=aarumugapandi400267&theme=tokyonight" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=aarumugapandi-t&theme=tokyonight" />
 </p>
 
 ---
@@ -58,7 +58,7 @@
 
 ### 📫 Let’s Connect
 
-- 📧 Email: **aarumugapandi400267@gmail.com**
+- 📧 Email: **aarumugapandi-t@gmail.com**
 - 💬 Always open to networking, learning, and collaboration
 
 ---
